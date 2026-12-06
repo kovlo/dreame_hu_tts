@@ -7,7 +7,13 @@ Készítettem 4 hangcsomagot a Microsoft Azure TTS használatával Dreame porsz�
 
 **Kompatibilitás és Információk:**
 * **Támogatott eszközök:** Valószínűleg minden **Dreame**, valamint a **Mova** és **Truver** robotporszívókon működik. (Megjegyzés: A szövegezés elsősorban a forgó felmosópadokhoz (rotary pads) illeszkedik, így a hengeres (roller) felmosós modelleknél előfordulhatnak apróbb megnevezésbeli pontatlanságok, de a működést ez nem befolyásolja.)
-* **Tesztelve:** Dreame X50 Ultra Complete és L10 Prime készüléken.
+  * Több éves tapasztalat alapján: amit a [Tasshack Dreame Vacuum Home Assistant integráció támogat](https://dv.tasshack.com/hu/guide/more/supported-devices), azon a hangcsomag működni fog, akkor is, ha egy-egy hang hiányzik a csomagból. Ha hiányzó hangot tapasztalsz, jelezd egy [hibajegyben](https://github.com/v1k70rk4/dreame_hu_tts/issues), és beletesszük. :)
+* **Tesztelve:**
+  * Dreame X60 Ultra
+  * Dreame X50 Ultra Complete
+  * Dreame L10 Prime
+  * Dreame L40 Ultra CE ([felhasználói visszajelzés](https://github.com/v1k70rk4/dreame_hu_tts/discussions/4))
+* **Garancia:** A Home Assistantos telepítés nem érinti a garanciát. Nem kell hozzá rootolás, és a firmware-hez sem nyúl: a robot ugyanazzal a gyári paranccsal tölti le a hangcsomagot, amellyel a hivatalos nyelveket is. A csomag csak egy ideiglenes (temp) mappába kerül, ezért ha az alkalmazásban nyelvet váltasz, eltűnik, és a robot visszaáll a gyári állapotra. A firmware automatikus frissítése nyugodtan bekapcsolva maradhat.
 * **Fordítás:** Mivel az eredeti angol csomag hiányos volt az újabb modellekhez, a hiányzó részek az eredeti kínai hangcsomag hallás alapú AI fordításával készültek. Emiatt apróbb hibák vagy félrefordítások előfordulhatnak, de a funkciók többsége érthető.
 
 ### Hangcsomagok adatai (Frissítve):
@@ -111,7 +117,13 @@ I have created 4 voice packages using Microsoft Azure TTS for Dreame vacuums. Tw
 **Compatibility and Info:**
 
   * **Supported Devices:** Likely works on all **Dreame**, as well as **Mova** and **Truver** robot vacuums. (Note: The wording is optimized for rotary mop pads; models with roller mops might have slight terminology discrepancies, but functionality remains unaffected.)
-  * **Tested on:** Dreame X50 Ultra Complete and L10 Prime.
+      * Years of experience show that if a device is [supported by the Tasshack Dreame Vacuum Home Assistant integration](https://dv.tasshack.com/guide/more/supported-devices), the voice pack will work on it, even if a few sounds are missing from the pack. If you notice a missing sound, please report it in an [issue](https://github.com/v1k70rk4/dreame_hu_tts/issues) and we'll add it. :)
+  * **Tested on:**
+      * Dreame X60 Ultra
+      * Dreame X50 Ultra Complete
+      * Dreame L10 Prime
+      * Dreame L40 Ultra CE ([user report](https://github.com/v1k70rk4/dreame_hu_tts/discussions/4))
+  * **Warranty:** Installing via Home Assistant does not affect your warranty. No rooting is needed and the firmware is not modified: the robot downloads the pack with the same built-in command it uses for the official languages. The pack is stored only in a temporary folder, so switching the language in the app removes it and the robot is back to its factory state. Automatic firmware updates can stay enabled.
   * **Translation:** Since the original English package was incomplete for newer models, the missing parts were translated from the original Chinese voice package using auditory AI translation. Therefore, minor errors may occur, but the functionality remains clear.
 
 ### Voice Package Data (Updated):
