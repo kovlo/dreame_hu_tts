@@ -13,6 +13,7 @@ Készítettem 4 hangcsomagot a Microsoft Azure TTS használatával Dreame porsz�
   * Dreame X50 Ultra Complete
   * Dreame L10 Prime
   * Dreame L40 Ultra CE ([felhasználói visszajelzés](https://github.com/v1k70rk4/dreame_hu_tts/discussions/4))
+* **Garancia:** A Home Assistantos telepítés nem érinti a garanciát. Nem kell hozzá rootolás, és a firmware-hez sem nyúl: a robot ugyanazzal a gyári paranccsal tölti le a hangcsomagot, amellyel a hivatalos nyelveket is. A csomag csak egy ideiglenes (temp) mappába kerül, ezért ha az alkalmazásban nyelvet váltasz, eltűnik, és a robot visszaáll a gyári állapotra. A firmware automatikus frissítése nyugodtan bekapcsolva maradhat.
 * **Fordítás:** Mivel az eredeti angol csomag hiányos volt az újabb modellekhez, a hiányzó részek az eredeti kínai hangcsomag hallás alapú AI fordításával készültek. Emiatt apróbb hibák vagy félrefordítások előfordulhatnak, de a funkciók többsége érthető.
 
 ### Hangcsomagok adatai (Frissítve):
@@ -103,6 +104,7 @@ I have created 4 voice packages using Microsoft Azure TTS for Dreame vacuums. Tw
       * Dreame X50 Ultra Complete
       * Dreame L10 Prime
       * Dreame L40 Ultra CE ([user report](https://github.com/v1k70rk4/dreame_hu_tts/discussions/4))
+  * **Warranty:** Installing via Home Assistant does not affect your warranty. No rooting is needed and the firmware is not modified: the robot downloads the pack with the same built-in command it uses for the official languages. The pack is stored only in a temporary folder, so switching the language in the app removes it and the robot is back to its factory state. Automatic firmware updates can stay enabled.
   * **Translation:** Since the original English package was incomplete for newer models, the missing parts were translated from the original Chinese voice package using auditory AI translation. Therefore, minor errors may occur, but the functionality remains clear.
 
 ### Voice Package Data (Updated):
